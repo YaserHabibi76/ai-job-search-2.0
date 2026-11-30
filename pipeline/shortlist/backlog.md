@@ -186,3 +186,16 @@ Overflow matches beyond each day's ~10-15/track cap on the daily shortlist. Revi
 | 2026-11-29 | analyst | Not disclosed (via FlexJobs) | Business Intelligence Developer (2nd req) | https://www.flexjobs.com/publicjobs/business-intelligence-developer-c652c826-fb3c-43cd-9389-6680f4cf858b | Likely a mirror of the sibling FlexJobs BI Developer posting logged today |
 | 2026-11-29 | analyst | Not disclosed (via UNC Charlotte career portal) | Remote Power BI Analyst | https://hireaniner.charlotte.edu/jobs/e4d33e2995f486bd8555b4ca47317f2a | University-hosted career portal, likely restricted to students/alumni of that institution |
 | 2026-11-29 | analyst | Limitlessli (via Remotive) | Data Analyst | https://remotive.com/remote/jobs/data/data-analyst-4994827 | Wants 5+ yrs experience and restricts to EST (UTC-5) timezone; double mismatch vs tenure and remote-anywhere preference |
+
+## 2026-11-30 overflow (analyst track)
+
+- Business Intelligence Analyst — Not disclosed (via Virtual Vocations) — https://www.virtualvocations.com/job/business-intelligence-analyst-3089258-i.html
+- Data Analyst — Not disclosed (via Virtual Vocations) — https://www.virtualvocations.com/job/data-analyst-3339930-i.html
+- Data Analyst — Not disclosed (via Virtual Vocations) — https://www.virtualvocations.com/job/data-analyst-3341582-i.html
+- Data Analyst — Not disclosed (via Virtual Vocations) — https://www.virtualvocations.com/job/data-analyst-3341329-i.html
+- Reporting Analyst — Not disclosed (via Virtual Vocations) — https://www.virtualvocations.com/job/reporting-analyst-3095099-i.html
+- Reporting Analyst — Not disclosed (via Virtual Vocations) — https://www.virtualvocations.com/job/reporting-analyst-3099025-i.html
+- Tableau Advisor — Tiger Analytics (via Workable) — https://jobs.workable.com/jobs/d3580fcf-058b-469b-bfa6-5a4af52889ed.md
+- Data Analyst, Solutions — Altana (via Outer Join) — https://outerjoin.us/remote-jobs/data-analyst-solutions-at-altana
+- Data Analyst — Altana (via Outer Join) — https://outerjoin.us/remote-jobs/data-analyst-at-altana
+- Data Analyst — Arrive (via Outer Join) — https://outerjoin.us/remote-jobs/data-analyst-2-at-arrive
